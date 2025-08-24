@@ -1,0 +1,38 @@
+| Category                            | Example                                                   | Developer / Org             | Unique Strength / Capability                                                                                                   |
+| ----------------------------------- | --------------------------------------------------------- | --------------------------- | ------------------------------------------------------------------------------------------------------------------------------ |
+| **Chatbots**                        | **ChatGPT**                                               | OpenAI                      | Strong general-purpose conversation; multimodal features (text, image, audio) ([The Sun][1])                                   |
+|                                     | **Gemini (formerly Bard)**                                | Google                      | Multi-language support across platforms; integrated into Google ecosystem ([Wikipedia][2])                                     |
+|                                     | **Grok**                                                  | xAI (Elon Musk)             | Embedded in X and Tesla; capable of real-time search and tool use via Grok 4 ([Wikipedia][3])                                  |
+|                                     | **Ernie Bot**                                             | Baidu                       | Strong Chinese-language performance; over 200M users; censorship-aware ([Wikipedia][4])                                        |
+| **Embodied Chatbot**                | **Kuki AI (formerly Mitsuku)**                            | Pandorabots framework       | Award-winning social chatbot (5× Loebner Prize); engaging metaverse persona ([Wikipedia][5])                                   |
+| **Specialized LLM Chatbot**         | **EduChat**                                               | Academic (ECNU, etc.)       | Domain-specific educational chatbot tailored for teachers, students, and parents ([arXiv][6])                                  |
+|                                     | **ChatCounselor**                                         | Academic (Liu et al.)       | Mental health chatbot trained on real psychologist conversations—high counseling accuracy ([arXiv][7])                         |
+| **AI Agents**                       | **Manus**                                                 | Butterfly Effect, Singapore | Early autonomous agent capable of independent planning/decision-making in real-world tasks ([Wikipedia][8])                    |
+|                                     | **Moveworks Agentic AI**                                  | Moveworks                   | Enterprise cross-department automation for HR/IT/eng operations via orchestration engine ([Moveworks][9])                      |
+|                                     | **Workday Agentic Solutions**                             | Workday                     | Automates duties like expense reporting, succession planning, and recruiting ([Workday][10])                                   |
+|                                     | **Teneo.ai Agents**                                       | Teneo.ai                    | Rapid agent deployment for customer support, sales, healthcare, finance—high accuracy & efficiency ([Teneo.Ai][11])            |
+| **Agentic AI (Autonomous Systems)** | **Siemens Industrial Edge**                               | Siemens                     | Machines adjust parameters automatically—e.g., speed/temperature—to avoid downtime ([Knowmax][12])                             |
+|                                     | **Blue River Technology**                                 | John Deere (Precision Ag)   | See & Spray system targets herbicide application per plant—reduces chemicals and acts autonomously ([Knowmax][12])             |
+|                                     | **Inworld AI NPCs**                                       | Inworld AI                  | Emotionally intelligent, context-aware game characters with autonomous behavioral responses ([Knowmax][12])                    |
+| **Agentic AI Use Cases**            | **CrowdStrike Falcon / SentinelOne / Microsoft Defender** | Cybersecurity firms         | Autonomous threat detection and response across endpoints ([Akka][13])                                                         |
+|                                     | **Khanmigo (Khan Academy)**                               | Khan Academy                | Adaptive, GPT-powered tutoring agent offering personalized learning experiences ([Akka][13])                                   |
+|                                     | **Perplexity Pro**                                        | Perplexity                  | Acts as a multi-step research assistant—allows citations and report-style outputs ([Akka][13])                                 |
+|                                     | **Rabbit R1**                                             | Rabbit (hardware)           | Life automation agent managing personal tasks and schedule via dedicated device ([Akka][13])                                   |
+|                                     | **IBM Watson Health**                                     | IBM                         | Autonomous reasoning for recommending cancer treatments based on patient data ([Intelligent Products][14], [Google Cloud][15]) |
+|                                     | **Mercedes-Benz MBUX Assistant**                          | Mercedes-Benz / Gemini      | Suggests dining options based on preferences and real-time driving context ([Intelligent Products][14])                        |
+
+[1]: https://www.thesun.co.uk/tech/36335284/what-is-chatgpt-openai/?utm_source=chatgpt.com "What is ChatGPT and who owns it?"
+[2]: https://en.wikipedia.org/wiki/Gemini_%28chatbot%29?utm_source=chatgpt.com "Gemini (chatbot)"
+[3]: https://en.wikipedia.org/wiki/Grok_%28chatbot%29?utm_source=chatgpt.com "Grok (chatbot)"
+[4]: https://en.wikipedia.org/wiki/Ernie_Bot?utm_source=chatgpt.com "Ernie Bot"
+[5]: https://en.wikipedia.org/wiki/Kuki_AI?utm_source=chatgpt.com "Kuki AI"
+[6]: https://arxiv.org/abs/2308.02773?utm_source=chatgpt.com "EduChat: A Large-Scale Language Model-based Chatbot System for Intelligent Education"
+[7]: https://arxiv.org/abs/2309.15461?utm_source=chatgpt.com "ChatCounselor: A Large Language Models for Mental Health Support"
+[8]: https://en.wikipedia.org/wiki/Manus_%28AI_agent%29?utm_source=chatgpt.com "Manus (AI agent)"
+[9]: https://www.moveworks.com/us/en/resources/blog/agentic-ai-examples-use-cases.html?utm_source=chatgpt.com "6 Agentic AI Examples and Use Cases Transforming Businesses | Moveworks"
+[10]: https://www.workday.com/en-au/topics/ai/agentic-ai.html?utm_source=chatgpt.com "What Is Agentic AI? Definition, Types, Examples | Workday Aus & NZ"
+[11]: https://www.teneo.ai/blog/what-are-ai-agents-6-powerful-examples-in-action?utm_source=chatgpt.com "What Are AI Agents? Definition, Types, and Enterprise Use..."
+[12]: https://knowmax.ai/blog/agentic-ai-vs-generative-ai/?utm_source=chatgpt.com "Agentic AI vs Generative AI: Differences, Examples & Use Cases"
+[13]: https://akka.io/blog/use-cases-for-agentic-ai?utm_source=chatgpt.com "21 Agentic AI Use Cases & Examples Shaping the Future of AI"
+[14]: https://www.intelligentproducts.io/p/agentic-ai-explained-20-must-know?utm_source=chatgpt.com "⚪️ Agentic AI, Explained: 20 Must-Know Terms for the Autonomous Era"
+[15]: https://cloud.google.com/discover/what-is-agentic-ai?utm_source=chatgpt.com "What is agentic AI? Definition and differentiators | Google Cloud"
